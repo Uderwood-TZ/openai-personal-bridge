@@ -10,7 +10,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from credentials import read_key
 
-VERSION = "0.1.4"
+VERSION = "0.1.5"
 BASE = "https://api.openai.com/v1"
 DEFAULT_MODEL = "gpt-6.3-astra"
 DEFAULT_EFFORT = "max"

@@ -50,6 +50,8 @@ Each call creates its own Responses API request. Different Codex windows can cal
 
 The stdio worker can handle up to four tool calls at once per connection. When a connection closes, the bridge drops work still waiting to start. An already-started API request can still finish and use quota.
 
+The mixed-model test uses four independent Codex clients with Astra at <code>max</code>, Sol at <code>high</code>, Terra at <code>medium</code>, and Luna at <code>low</code>. It checks each answer, the reported request and API settings, and the uniqueness of the four response IDs. See the [changelog](CHANGELOG.md) for the release results.
+
 ## Credentials
 
 The bridge checks `OPENAI_PERSONAL_API_KEY`, its dedicated Windows Credential Manager entry, and then `OPENAI_API_KEY`. The two environment variables are forwarded by name. Keep the key in a local credential store or provide it in the environment of the Codex process that launches the plugin.

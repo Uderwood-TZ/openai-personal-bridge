@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.5
+
+- Expanded the parallel regression test to cover four simultaneous requests with distinct prompts, models, and reasoning levels. The Astra request omits both settings to exercise the bridge default. The other requests explicitly use Sol at `high`, Terra at `medium`, and Luna at `low`.
+- The test checks completion, exact answer-to-request pairing, distinct response IDs, the API-reported model, and both requested and API-reported reasoning effort for every call.
+- Added a regression test for selecting a different model with no reasoning override. The bridge leaves reasoning to that model's API default and reports the effort returned by the API.
+- Verified the four configurations on 0.1.4 and reran the same matrix against the installed 0.1.5 plugin with four independent Codex clients and real Responses API calls. All calls completed with their own answer and requested settings. The concurrent runs reproduced no settings or response mix-up.
+
 ## 0.1.4
 
 - Packaged the first public Windows marketplace release with local authorization instructions and an MIT license.
