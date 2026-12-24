@@ -1,0 +1,28 @@
+# Changelog
+
+## 0.1.4
+
+- Packaged the first public Windows marketplace release with local authorization instructions and an MIT license.
+- Verified independent tool requests across Codex windows and kept up to four simultaneous calls per MCP connection. Closing a connection now cancels its waiting calls without cancelling other windows' work.
+- Added requested and API-reported reasoning-effort fields to help users verify separate model calls alongside response IDs and token usage.
+- Added a system Python fallback for Windows installations that have neither bundled Python nor the `py` launcher.
+- Added credential-boundary, request-configuration and concurrent response correlation tests.
+- Passed five offline regression tests and four simultaneous live Codex client calls. Each live call used Astra with `max` reasoning and returned its own answer and API response ID.
+
+## 0.1.3
+
+- Added explicit clipboard-based key entry so the user can copy the key and press Enter when Ctrl+V is unavailable. Hidden entry remained available.
+- Confirmed an authenticated Responses API call returned a real answer with the default Astra model and token usage.
+
+## 0.1.2
+
+- Set GPT-6.3 Astra and `max` reasoning as defaults. Preserved overrides on individual requests and the API default reasoning effort for a different model when no override is provided.
+
+## 0.1.1
+
+- Forwarded the dedicated local credential variable and added `OPENAI_API_KEY` as a local environment fallback. The Windows credential entry retains priority over the generic variable.
+
+## 0.1.0
+
+- Created the local `@OpenAI Personal` marketplace plugin with Responses API calls, project model discovery, Windows Credential Manager enrollment, and explicit API errors.
+- Used GPT-6 Luna with `low` reasoning as the original default.

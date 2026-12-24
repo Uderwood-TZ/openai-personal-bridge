@@ -1,0 +1,12 @@
+{
+  "name": "openai-personal",
+  "version": "0.1.4",
+  "description": "Send explicit text requests to the OpenAI Responses API with your local Personal project key.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "requires_local_executor": true,
+  "interface": {
+    "displayName": "OpenAI Personal",
+    "shortDescription": "OpenAI API with your Personal project key"
+  }
+}

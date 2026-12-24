@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "openai-personal": {
+      "command": "cmd.exe",
+      "args": ["/d", "/c", "run.cmd"],
+      "env_vars": ["OPENAI_PERSONAL_API_KEY", "OPENAI_API_KEY"],
+      "cwd": ".",
+      "startup_timeout_sec": 15,
+      "tool_timeout_sec": 100
+    }
+  }
+}
