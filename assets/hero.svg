@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="336" viewBox="0 0 1280 336" role="img" aria-labelledby="title description">
+  <title id="title">OpenAI Personal Bridge</title>
+  <desc id="description">Choose a model and reasoning effort per call. A Codex plugin using MCP.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2=".4">
+      <stop stop-color="#080f1c"/><stop offset=".57" stop-color="#0c1320"/><stop offset="1" stop-color="#0c4943"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#21baae" stop-opacity=".18"/><stop offset="1" stop-color="#21baae" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2=".64">
+      <stop stop-color="#21baae"/><stop offset=".51" stop-color="#88ffda"/><stop offset="1" stop-color="#21baae"/>
+    </linearGradient>
+    <radialGradient id="spark">
+      <stop stop-color="#88ffda" stop-opacity=".9"/><stop offset="1" stop-color="#88ffda" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#88ffda" opacity=".14"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1280" height="336" rx="23"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="336" fill="url(#base)"/>
+    <ellipse cx="1045" cy="164" rx="370" ry="276" fill="url(#light)"/>
+    <rect x="790" width="490" height="336" fill="url(#grid)"/>
+    <g transform="translate(1024 168)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse rx="134" ry="44" transform="translate(0 20) rotate(0)" stroke="url(#line)" opacity="0.48" stroke-width="1.35"/>
+    <ellipse rx="134.34" ry="50.62" transform="translate(8.46 18.75) rotate(3.4)" stroke="url(#line)" opacity="0.53" stroke-width="1.35"/>
+    <ellipse rx="135.32" ry="56.4" transform="translate(16.44 15.15) rotate(6.79)" stroke="url(#line)" opacity="0.58" stroke-width="1.35"/>
+    <ellipse rx="136.91" ry="60.64" transform="translate(23.5 9.66) rotate(10.19)" stroke="url(#line)" opacity="0.62" stroke-width="1.35"/>
+    <ellipse rx="139" ry="62.79" transform="translate(29.25 2.95) rotate(13.58)" stroke="url(#line)" opacity="0.66" stroke-width="1.35"/>
+    <ellipse rx="141.49" ry="62.59" transform="translate(33.36 -4.12) rotate(16.98)" stroke="url(#line)" opacity="0.7" stroke-width="1.35"/>
+    <ellipse rx="144.23" ry="60.07" transform="translate(35.61 -10.68) rotate(20.38)" stroke="url(#line)" opacity="0.73" stroke-width="1.35"/>
+    <ellipse rx="147.07" ry="55.53" transform="translate(35.86 -15.9) rotate(23.77)" stroke="url(#line)" opacity="0.75" stroke-width="1.35"/>
+    <ellipse rx="149.84" ry="49.55" transform="translate(34.1 -19.13) rotate(27.17)" stroke="url(#line)" opacity="0.76" stroke-width="1.35"/>
+    <ellipse rx="152.41" ry="42.87" transform="translate(30.44 -19.96) rotate(30.57)" stroke="url(#line)" opacity="0.76" stroke-width="1.35"/>
+    <ellipse rx="154.61" ry="36.34" transform="translate(25.08 -18.3) rotate(33.96)" stroke="url(#line)" opacity="0.75" stroke-width="1.35"/>
+    <ellipse rx="156.33" ry="30.77" transform="translate(18.31 -14.35) rotate(37.36)" stroke="url(#line)" opacity="0.74" stroke-width="1.35"/>
+    <ellipse rx="157.48" ry="26.85" transform="translate(10.51 -8.6) rotate(40.75)" stroke="url(#line)" opacity="0.72" stroke-width="1.35"/>
+    <ellipse rx="157.98" ry="25.08" transform="translate(2.13 -1.78) rotate(44.15)" stroke="url(#line)" opacity="0.69" stroke-width="1.35"/>
+    <ellipse rx="157.81" ry="25.67" transform="translate(-6.37 5.27) rotate(47.55)" stroke="url(#line)" opacity="0.65" stroke-width="1.35"/>
+    <ellipse rx="156.98" ry="28.56" transform="translate(-14.51 11.66) rotate(50.94)" stroke="url(#line)" opacity="0.61" stroke-width="1.35"/>
+    <ellipse rx="155.54" ry="33.39" transform="translate(-21.84 16.59) rotate(54.34)" stroke="url(#line)" opacity="0.56" stroke-width="1.35"/>
+    <ellipse rx="153.56" ry="39.54" transform="translate(-27.95 19.44) rotate(57.74)" stroke="url(#line)" opacity="0.51" stroke-width="1.35"/>
+    <ellipse rx="151.16" ry="46.25" transform="translate(-32.5 19.86) rotate(61.13)" stroke="url(#line)" opacity="0.46" stroke-width="1.35"/>
+    <ellipse rx="148.47" ry="52.68" transform="translate(-35.23 17.79) rotate(64.53)" stroke="url(#line)" opacity="0.41" stroke-width="1.35"/>
+    <ellipse rx="145.64" ry="58.02" transform="translate(-35.98 13.5) rotate(67.92)" stroke="url(#line)" opacity="0.37" stroke-width="1.35"/>
+    <ellipse rx="142.84" ry="61.61" transform="translate(-34.73 7.52) rotate(71.32)" stroke="url(#line)" opacity="0.32" stroke-width="1.35"/>
+    <ellipse rx="140.21" ry="62.99" transform="translate(-31.53 0.59) rotate(74.72)" stroke="url(#line)" opacity="0.28" stroke-width="1.35"/>
+    <ellipse rx="137.9" ry="62" transform="translate(-26.56 -6.41) rotate(78.11)" stroke="url(#line)" opacity="0.25" stroke-width="1.35"/>
+    <ellipse rx="136.05" ry="58.75" transform="translate(-20.11 -12.6) rotate(81.51)" stroke="url(#line)" opacity="0.23" stroke-width="1.35"/>
+    <ellipse rx="134.75" ry="53.66" transform="translate(-12.54 -17.22) rotate(84.91)" stroke="url(#line)" opacity="0.21" stroke-width="1.35"/>
+    <ellipse rx="134.08" ry="47.36" transform="translate(-4.26 -19.68) rotate(88.3)" stroke="url(#line)" opacity="0.2" stroke-width="1.35"/>
+    <ellipse rx="134.08" ry="40.64" transform="translate(4.26 -19.68) rotate(91.7)" stroke="url(#line)" opacity="0.2" stroke-width="1.35"/>
+    <ellipse rx="134.75" ry="34.34" transform="translate(12.54 -17.22) rotate(95.09)" stroke="url(#line)" opacity="0.21" stroke-width="1.35"/>
+    <ellipse rx="136.05" ry="29.25" transform="translate(20.11 -12.6) rotate(98.49)" stroke="url(#line)" opacity="0.23" stroke-width="1.35"/>
+    <ellipse rx="137.9" ry="26" transform="translate(26.56 -6.41) rotate(101.89)" stroke="url(#line)" opacity="0.25" stroke-width="1.35"/>
+    <ellipse rx="140.21" ry="25.01" transform="translate(31.53 0.59) rotate(105.28)" stroke="url(#line)" opacity="0.28" stroke-width="1.35"/>
+    <ellipse rx="142.84" ry="26.39" transform="translate(34.73 7.52) rotate(108.68)" stroke="url(#line)" opacity="0.32" stroke-width="1.35"/>
+    <ellipse rx="145.64" ry="29.98" transform="translate(35.98 13.5) rotate(112.08)" stroke="url(#line)" opacity="0.37" stroke-width="1.35"/>
+    <ellipse rx="148.47" ry="35.32" transform="translate(35.23 17.79) rotate(115.47)" stroke="url(#line)" opacity="0.41" stroke-width="1.35"/>
+    <ellipse rx="151.16" ry="41.75" transform="translate(32.5 19.86) rotate(118.87)" stroke="url(#line)" opacity="0.46" stroke-width="1.35"/>
+    <ellipse rx="153.56" ry="48.46" transform="translate(27.95 19.44) rotate(122.26)" stroke="url(#line)" opacity="0.51" stroke-width="1.35"/>
+    <ellipse rx="155.54" ry="54.61" transform="translate(21.84 16.59) rotate(125.66)" stroke="url(#line)" opacity="0.56" stroke-width="1.35"/>
+    <ellipse rx="156.98" ry="59.44" transform="translate(14.51 11.66) rotate(129.06)" stroke="url(#line)" opacity="0.61" stroke-width="1.35"/>
+    <ellipse rx="157.81" ry="62.33" transform="translate(6.37 5.27) rotate(132.45)" stroke="url(#line)" opacity="0.65" stroke-width="1.35"/>
+    <ellipse rx="157.98" ry="62.92" transform="translate(-2.13 -1.78) rotate(135.85)" stroke="url(#line)" opacity="0.69" stroke-width="1.35"/>
+    <ellipse rx="157.48" ry="61.15" transform="translate(-10.51 -8.6) rotate(139.25)" stroke="url(#line)" opacity="0.72" stroke-width="1.35"/>
+    <ellipse rx="156.33" ry="57.23" transform="translate(-18.31 -14.35) rotate(142.64)" stroke="url(#line)" opacity="0.74" stroke-width="1.35"/>
+    <ellipse rx="154.61" ry="51.66" transform="translate(-25.08 -18.3) rotate(146.04)" stroke="url(#line)" opacity="0.75" stroke-width="1.35"/>
+    <ellipse rx="152.41" ry="45.13" transform="translate(-30.44 -19.96) rotate(149.43)" stroke="url(#line)" opacity="0.76" stroke-width="1.35"/>
+    <ellipse rx="149.84" ry="38.45" transform="translate(-34.1 -19.13) rotate(152.83)" stroke="url(#line)" opacity="0.76" stroke-width="1.35"/>
+    <ellipse rx="147.07" ry="32.47" transform="translate(-35.86 -15.9) rotate(156.23)" stroke="url(#line)" opacity="0.75" stroke-width="1.35"/>
+    <ellipse rx="144.23" ry="27.93" transform="translate(-35.61 -10.68) rotate(159.62)" stroke="url(#line)" opacity="0.73" stroke-width="1.35"/>
+    <ellipse rx="141.49" ry="25.41" transform="translate(-33.36 -4.12) rotate(163.02)" stroke="url(#line)" opacity="0.7" stroke-width="1.35"/>
+    <ellipse rx="139" ry="25.21" transform="translate(-29.25 2.95) rotate(166.42)" stroke="url(#line)" opacity="0.66" stroke-width="1.35"/>
+    <ellipse rx="136.91" ry="27.36" transform="translate(-23.5 9.66) rotate(169.81)" stroke="url(#line)" opacity="0.62" stroke-width="1.35"/>
+    <ellipse rx="135.32" ry="31.6" transform="translate(-16.44 15.15) rotate(173.21)" stroke="url(#line)" opacity="0.58" stroke-width="1.35"/>
+    <ellipse rx="134.34" ry="37.38" transform="translate(-8.46 18.75) rotate(176.6)" stroke="url(#line)" opacity="0.53" stroke-width="1.35"/>
+    <ellipse rx="134" ry="44" transform="translate(-0 20) rotate(180)" stroke="url(#line)" opacity="0.48" stroke-width="1.35"/>
+    <g transform="translate(-100 -83) scale(1.4)"><circle r="17" fill="url(#spark)"/><path d="M0-10Q.8-.9 12 0Q.8.9 0 10Q-.8.9-12 0Q-.8-.9 0-10Z" fill="#fff"/></g>
+    <g transform="translate(99 81) scale(1.0)"><circle r="17" fill="url(#spark)"/><path d="M0-10Q.8-.9 12 0Q.8.9 0 10Q-.8.9-12 0Q-.8-.9 0-10Z" fill="#fff"/></g>
+    </g>
+    <g transform="translate(65 65)" stroke="url(#line)" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="M0 22V15a10 10 0 0 1 20 0v7M12 22V15a10 10 0 0 1 20 0v7"/>
+    </g>
+    <text x="117" y="86" font-family="Consolas, monospace" font-weight="bold" font-size="18.5" letter-spacing="2.3" fill="#88ffda">CODEX  /  MCP  /  RESPONSES API</text>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <text x="62" y="184" font-size="62" font-weight="700" letter-spacing="-2.4" fill="#f6f9ff">OpenAI Personal Bridge</text>
+      <text x="66" y="247" font-size="27" fill="#c4d1e3">Choose a model and reasoning effort per call</text>
+    </g>
+  </g>
+</svg>

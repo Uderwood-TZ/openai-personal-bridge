@@ -1,5 +1,11 @@
 # Changelog
 
+### Documentation · 2026-12-25
+
+- Added a project banner, direct links to setup and tools, and a worked Codex prompt. The Chinese overview covers the default workflow.
+- Added a per-request model example and explained the difference between checking project access and generating a response that consumes API quota.
+- Added an opt-in TOML example for the MCP server bundled with this GitHub marketplace. Users can enable it per plugin and restore inherited behavior by removing the setting.
+
 ## 0.1.5
 
 - Expanded the parallel regression test to cover four simultaneous requests with distinct prompts, models, and reasoning levels. The Astra request omits both settings to exercise the bridge default. The other requests explicitly use Sol at `high`, Terra at `medium`, and Luna at `low`.
